@@ -21,7 +21,7 @@
 ## Storyline / Setting / Theme
 - **Setting:** A fantasy dungeon filled with traps, monsters, and treasures.
 - **Theme:** Strategic dungeon defense against increasingly skilled hero parties.
-- **Visuals:** *To be added*
+- **Visuals:** Flat, warm colors. White outline on characters as if they were cut out of paper. 
 
 ---
 
