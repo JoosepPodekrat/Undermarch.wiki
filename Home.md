@@ -5,7 +5,7 @@
 - Leo-Martin Pala
 - Joosep Podekrat
 - Anna Liisa Nurm
-- Katariina Podekrat
+- Katarina Podekrat
 
 ---
 
