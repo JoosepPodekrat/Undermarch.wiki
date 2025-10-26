@@ -26,6 +26,8 @@
 ---
 
 ## Market Research
+Following in the shoes of games such as the Dungeon Keeper series.
+While standard tower defense is a relatively saturated market, defending using units is a very small part of that, and playing as the villain is still quite novel for the genre.
 *to be added*
 
 ---
