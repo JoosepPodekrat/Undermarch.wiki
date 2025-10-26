@@ -1,34 +1,77 @@
-# Welcome to the Undermarch wiki!
+# Welcome to the Undermarch Wiki!
 
-## Team Members:
-* Osvald Nigola
-* Leo-Martin Pala
-* Joosep Podekrat
-* Anna Liisa Nurm
-* (Katariina Podekrat)
+## Team Members
+- Osvald Nigola
+- Leo-Martin Pala
+- Joosep Podekrat
+- Anna Liisa Nurm
+- Katariina Podekrat
+
+---
 
 ## Gameplay Overview
+- **Aim:** Build and improve your dungeon to withstand hero parties.
+- **Start:** Begin with a poorly defended dungeon. Build traps, command troops, and redesign your layout.
+- **Player Actions vs Game Response:** Poor defenses or wasteful resource use lead to dungeon overrun. Efficient planning leads to successful defense.
+- **Progression:** Heroes evolve over time, becoming stronger and gaining skills, requiring smarter defenses.
+- **Failure/Success:** Fail if a hero party reaches the dungeon’s end. Succeed if main threats are defeated.
 
-* Aim: Build and improve your dungeon to withstand hero parties.
-* Start: Begin with a poorly defended dungeon. Build traps, command troops, and redesign the layout.
-* Player Actions vs Game Response: Poor defenses or wasteful resource use lead to a dungeon overrun. Efficient planning leads to successful defense.
-* Progression: Heroes become stronger and more skilled over time, requiring smarter defenses.
-* Failure/Success: Fail if a hero party reaches the dungeon’s end. Succeed if main threats are defeated.
+---
 
 ## Storyline / Setting / Theme
+- **Setting:** A fantasy dungeon filled with traps, monsters, and treasures.
+- **Theme:** Strategic dungeon defense against increasingly skilled hero parties.
+- **Visuals:** *To be added*
 
-* Setting: A fantasy dungeon filled with traps, monsters, and treasures.
-* Theme: Strategic dungeon defense against increasingly skilled hero parties.
-* Visuals: -coming-
+---
 
 ## Market Research
+*to be added*
+
 ---
-## MVP tasks
-1. Creating a basic defensible space
-2. Making the first hero and first defense
-3. Creating a playable "Wave"
 
-## Paper prototype?
+## MVP Tasks
+1. Create a basic defensible space.
+2. Introduce the first hero and first defense.
+3. Create a playable "Wave".
 
-## First milestone
+---
 
+## Color Palettes
+| Element             | Hex Code  |
+|--------------------|-----------|
+
+
+---
+
+## UI Mockups
+1. **to be added**  
+   ![Mockup 1](link-to-image)  
+---
+
+## First Milestone
+
+### Implemented Features
+- **Equipment system:** 4 slots for monsters and heroes
+- **Tick-based gameplay:** Pause, slow, fast-forward
+- **Faction-based combat:** Monsters and heroes fight but respect alliances
+
+### Completed Tasks
+- Implemented equipment system for monsters and adventurers
+- Tick-based gameplay functionality
+- Faction-based combat logic
+- Basic dungeon and hero interactions
+
+### Tasks for Next Milestone
+- Implement tech tree for dungeon expansion (e.g., skeleton crypt, goblin lair)
+- Improve adventurer AI for better coordination and survival
+- Add adventurer evolution mechanics
+- Introduce additional spells, traps, and monster types
+- Expand modularity for future modding support
+
+---
+
+## Itch.io Page
+[Undermarch on Itch.io](https://yourgame.itch.io)  
+
+---
