@@ -72,6 +72,6 @@
 ---
 
 ## Itch.io Page
-[Undermarch on Itch.io](https://yourgame.itch.io)  
+[Undermarch on Itch.io](https://chadenprojects.itch.io/undermarch)  
 
 ---
