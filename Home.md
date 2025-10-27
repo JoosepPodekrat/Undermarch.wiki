@@ -1,6 +1,7 @@
-# Welcome to the Undermarch Wiki!
+# Welcome to the Undermarch Wiki!![LOGO](https://github.com/user-attachments/assets/bcdc2e4a-4a44-4577-9d61-ff38e97ff37f)
 
 ## Team Members
+
 - Osvald Nigola
 - Leo-Martin Pala
 - Joosep Podekrat
@@ -46,9 +47,9 @@ While standard tower defense is a relatively saturated market, defending using u
 
 ---
 
-## UI Mockups
-1. **to be added**  
-   ![Mockup 1](link-to-image)  
+## UI Mockup
+1. 
+![image (1)](https://github.com/user-attachments/assets/c2015ef4-0ca3-4969-9f9b-7b6adaf9441b) 
 ---
 
 ## First Milestone
