@@ -47,8 +47,10 @@ While standard tower defense is a relatively saturated market, defending using u
 | Stone Ground | #55575A | Floor and structural elements |
 | Player | #F3C0CA | Player |
 | Hero | #FFFFFF | Hero characters |
+| Traps | #A4D1DF | Traps for heros |
 
-[Color Palette](https://colordesigner.io/color-palette-builder?mode=lch&steps=10&him=constant#6B6161-545659-F3BFC9-FFFFFF)
+
+[Color Palette](https://colordesigner.io/color-palette-builder?mode=lch&steps=10&him=constant#6B6161-545659-F3BFC9-FFFFFF-A4D1DF)
 
 _____*Note: This is the initial color palette used for Milestone 1 and will likely evolve in later stages.*_____
 ---
@@ -59,6 +61,8 @@ _____*Note: This is the initial color palette used for Milestone 1 and will like
 ---
 
 ## First Milestone
+![image (2)](https://github.com/user-attachments/assets/ee35bdd1-5aaa-43eb-bb35-a615ffc9b197)
+
 
 ### Implemented Features
 - **Equipment system:** 4 slots for monsters and heroes
