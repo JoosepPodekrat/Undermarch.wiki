@@ -41,10 +41,16 @@ While standard tower defense is a relatively saturated market, defending using u
 ---
 
 ## Color Palettes
-| Element             | Hex Code  |
-|--------------------|-----------|
+| Element | Hex Code | Usage |
+|----------|-----------|--------|
+| Dungeon Walls | #6A6060 | Base wall color |
+| Stone Ground | #55575A | Floor and structural elements |
+| Player | #F3C0CA | Player |
+| Hero | #FFFFFF | Hero characters |
 
+[Color Palette](https://colordesigner.io/color-palette-builder?mode=lch&steps=10&him=constant#6B6161-545659-F3BFC9-FFFFFF)
 
+_____*Note: This is the initial color palette used for Milestone 1 and will likely evolve in later stages.*_____
 ---
 
 ## UI Mockup
